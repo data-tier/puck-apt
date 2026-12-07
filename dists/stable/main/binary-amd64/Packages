@@ -36,3 +36,22 @@ Description: Privacy-first network intelligence agent
  and internet health, shipping events to the Puck cloud for analysis.
  No DPI. No packet capture. No promiscuous mode.
 
+Package: puck-agent
+Architecture: amd64
+Version: 1.4.0
+Priority: optional
+Section: net
+Maintainer: Puck Network <support@data-tier.com>
+Depends: libc6
+Filename: pool/main/puck-agent_1.4.0_amd64.deb
+Size: 3806270
+MD5sum: 1542ee54b67c82fd1975491317ac786f
+SHA1: 26ec0de11e22c5601d9be78ab477c4dfabbbc649
+SHA256: 5a98fd03d10442f9ad42180a02f5ff907681d720505f2adf8e5cd08d3b2dd9f2
+SHA512: 47291ca57b8907fd9f08c74a82aed13606ba2f28ff7e4b453fca03c67cd823b2ebda639e672a999d8e70011074110f5f3411d4d7874a01072789220c8076e278
+Homepage: https://puck.data-tier.com
+Description: Privacy-first network intelligence agent
+ Puck agent monitors your local network for device arrivals/departures
+ and internet health, shipping events to the Puck cloud for analysis.
+ No DPI. No packet capture. No promiscuous mode.
+
